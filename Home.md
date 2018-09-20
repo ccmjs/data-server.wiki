@@ -1,8 +1,10 @@
-### What this Repository contains
+## What this Repository contains
 
-This repository contains a simple NodeJS _ccm_-compatible webserver for server-side data management via HTTP using MongoDB and CORS (`index.html`). Open `index.html` for testing CREATE, READ, UPDATE and DELETE operation. NodeJS and MongoDB and required npm modules must be installed (run `npm install` to use `packages.json`). Webserver and MongoDB must be started.
+This repository contains a simple NodeJS _ccm_-compatible webserver for server-side data management via HTTP using MongoDB and CORS (`index.js`). See `index.html` in the Browser for testing CREATE, READ, UPDATE and DELETE operation. NodeJS and MongoDB and required npm modules must be installed (run `npm install` to use `packages.json`). Webserver and MongoDB must be running.
 
-The following content describes _ccm_ data management in general.
+**The following content describes _ccm_ data management in general:**
+
+***
 
 ### Table Of Contents
 * [Introduction](#introduction)
